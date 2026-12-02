@@ -2,8 +2,8 @@
 class Openbridge < Formula
   desc "Local-first home automation bridge, Homebridge-compatible"
   homepage "https://docs.nubisco.io/openbridge/"
-  url "https://registry.npmjs.org/@nubisco/openbridge/-/openbridge-1.49.1.tgz"
-  sha256 "0e2a90b879e106d731ec3592aa850c7d1a3750e44196c47717d6da9b56c186c3"
+  url "https://registry.npmjs.org/@nubisco/openbridge/-/openbridge-1.49.2.tgz"
+  sha256 "8fc689522f10e0eb194c1fe56289643a9d35ea70dcca41f369a9a537f8ae2629"
   license "MIT"
 
   depends_on "node"
