@@ -2,22 +2,22 @@
 class Alter < Formula
   desc "Your second brain, running on your own machine"
   homepage "https://nubisco.io"
-  version "1.5.1"
+  version "1.6.0"
 
   on_macos do
     on_arm do
-      url "https://downloads.nubisco.io/alter/v1.5.1/alter-1.5.1-darwin-arm64.tar.gz"
-      sha256 "b08c9b3d87e05c991de4595adfe1516d4e7b59b6efabdcf250c5b881984afb4c"
+      url "https://downloads.nubisco.io/alter/v1.6.0/alter-1.6.0-darwin-arm64.tar.gz"
+      sha256 "e63ed92ad22efc8e29e3d288b6bcb05d8c2bdcdbe9fdf7260548fada98a04904"
     end
   end
   on_linux do
     on_arm do
-      url "https://downloads.nubisco.io/alter/v1.5.1/alter-1.5.1-linux-arm64.tar.gz"
-      sha256 "0ad4bcea60209410d7c979a78013616452dbe1a8dee89c93a114cee76b8462ff"
+      url "https://downloads.nubisco.io/alter/v1.6.0/alter-1.6.0-linux-arm64.tar.gz"
+      sha256 "aae36c6a5ba68ab64170435ae779d108fdc773d5da09d5b1c1cce9448a011ee6"
     end
     on_intel do
-      url "https://downloads.nubisco.io/alter/v1.5.1/alter-1.5.1-linux-x64.tar.gz"
-      sha256 "62e01db278f210d18045a1753f44e8683829a5d07c668d56e33d2f9aa1ce61cf"
+      url "https://downloads.nubisco.io/alter/v1.6.0/alter-1.6.0-linux-x64.tar.gz"
+      sha256 "19a847ddbb9b684f3996b9b6fd958c6de6574b1fcecf3dbf6d01967b3ca90f71"
     end
   end
 
